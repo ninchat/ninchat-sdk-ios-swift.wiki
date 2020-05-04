@@ -1,8 +1,15 @@
-# Installation
+## Requirements
 
-SDK is available for iOS project running iOS >= 10.0 on Cocoapods. Use the following example to install the SDK.
+The following requirements are necessary for using the SDK
 
-```
+* iOS >= 10.0
+* Swift >= 5.0
+
+
+
+### Cocoapods
+
+```ruby
 platform :ios, '10.0'
 use_frameworks!
 
