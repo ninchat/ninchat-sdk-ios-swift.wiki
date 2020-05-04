@@ -6,12 +6,11 @@ You must keep a reference to the created API client instance until the SDK UI te
 
 ```swift
 import NinchatSDKSwift
-import NinchatLowLevelClient
 
 self.ninchatSession = NINChatSession(configKey: configKey)
 ```
 
-or in a more advanced way:
+or in a more advanced way (the `NinchatLowLevelClient` must be imported).
 
 ```swift
 import NinchatSDKSwift

@@ -4,10 +4,9 @@ The SDK uses a delegate pattern for providing callbacks into the host applicatio
 
 ### Session did end
 
+This *required* method is called when the chat session has terminated. The host app should remove the SDK UI from its UI stack and restore the navigation bar if it uses one.
+
 ```swift
-/// This method is called when the chat session has terminated.
-/// The host app should remove the SDK UI from its UI stack and restore
-/// the navigation bar if it uses one.
 func ninchatDidEnd(_ ninchat: NINChatSession) {
 	  self.navigationController?.popToViewController(self, animated: true)
   	self.ninchatSession.deallocate()
@@ -18,10 +17,9 @@ func ninchatDidEnd(_ ninchat: NINChatSession) {
 
 ### Override SDK assets (color, image)
 
+These *optional* methods are called when ever loading an overrideable graphics asset. The host app may supply a custom UIImage and UIColor to be shown in the SDK UI. For any asset it does NOT wish to override, return nil. List of available keys are available [here](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
+
 ```swift
-/// This method is called when ever loading an overrideable graphics asset;
-/// the host app may supply a custom UIImage and UIColor to be shown in the SDK UI.
-/// For any asset it does NOT wish to override, return nil.
 func ninchat(_ session: NINChatSession, overrideColorAssetForKey assetKey: ColorConstants) -> UIColor? {
     switch assetKey {
     case .buttonPrimaryText:
@@ -45,10 +43,11 @@ func ninchat(_ session: NINChatSession, overrideImageAssetForKey assetKey: Asset
 
 ### Low-level API event
 
+This *optional* method is called when ever a low-level API event is received. The host application may respond to these events by using the exposed low-level library; see NINChatSession.session. To use this delegate method, the host app must import `NinchatLowLevelClient`.
+
 ```swift
-/// This method is called when ever a low-level API event is received.
-/// The host application may respond to these events by using the exposed
-/// low-level library; see NINChatSession.session. Optional method.
+import NinchatLowLevelClient
+
 func ninchat(_ session: NINChatSession, onLowLevelEvent params: NINLowLevelClientProps, payload: NINLowLevelClientPayload, lastReply: Bool) {
     let eventType = try! params.getString("event")
     switch eventType {
@@ -64,8 +63,9 @@ func ninchat(_ session: NINChatSession, onLowLevelEvent params: NINLowLevelClien
 
 ### SDK Log output
 
+This *optional* method is called when the SDK emits a log message.
+
 ```swift
-/// This method is called when the SDK emits a log message. Optional method.
 func ninchat(_ session: NINChatSession, didOutputSDKLog message: String) {
     log.debug("Ninchat session ended; removing the SDK UI")
 }
@@ -76,9 +76,9 @@ func ninchat(_ session: NINChatSession, didOutputSDKLog message: String) {
 
 ### Session resume did fail
 
+This *optional* method is called when the SDK was unable to resume a session using provided credentials. The return value determines if the SDK should initiate a new session or not.
+
 ```swift
-/// This method is called when the SDK was unable to resume a session using provided credentials.
-/// The return value determines if the SDK should initiate a new session or not.
 func ninchatDidFail(toResumeSession session: NINChatSession) -> Bool {
      return true
 } 
