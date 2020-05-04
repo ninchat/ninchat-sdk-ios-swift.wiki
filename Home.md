@@ -5,7 +5,25 @@ Welcome to the Swift iOS SDK wiki! This wiki contains useful guides and how to u
 
 ### Table of Contents
 
-
+* [Installation](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Installation)
+* [How to use the SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage)
+    * [Create the API client](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#creating-the-api-client)
+        * [Optional parameters](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#optional-parameters)
+        * [User agent header](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#user-agent-header-optional)
+    * [Start the API client](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#start-the-api-client)
+    * [Resume a session](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#resume-a-session)
+    * [Showing the SDK UI](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#showing-the-sdk-ui)
+    * [Deallocate SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#deallocate-sdk)
+    * [Limitations imposed by the SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#limitations-imposed-by-the-sdk)
+* [SDK delegate methods](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates)
+    * [Session did end](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#session-did-end)
+    * [Override SDK assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#override-sdk-assets-color-image)
+    * [Low-level API event](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#low-level-api-event)
+    * [SDK Log output](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#sdk-log-output)
+    * [Session resume did fail](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#session-resume-did-fail)
+* [Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
+    * [Overriding the Image Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-image-assets)
+    * [Overriding the Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-color-assets)
 
 
 
