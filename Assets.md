@@ -1,6 +1,6 @@
 ## Overriding the Image Assets
 
-Using the API delegate method `overrideImageAsset(session:overrideImageAssetForKey:)` you may supply your own Image assets as `UIImage` objects. See the table below for explanations on the supported asset keys.
+Using the API delegate method `ninchat(session:overrideImageAssetForKey:)` you may supply your own Image assets as `UIImage` objects. See the table below for explanations on the supported asset keys.
 
 Note that all the buttons may not be available in the UI. All the assets should be transparent where there is no color.
 
@@ -42,7 +42,7 @@ Note that all the buttons may not be available in the UI. All the assets should 
 
 ## Overriding the Color Assets
 
-Using the API delegate method `overrideColorAsset(session:overrideColorAssetForKey:)` you may supply your own color assets as `UIColor` objects. See the table below for explanations on the supported asset keys.
+Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you may supply your own color assets as `UIColor` objects. See the table below for explanations on the supported asset keys.
 
 | Asset key            | Related UI control(s)                             |
 | -------------------- | ------------------------------------------------- |
