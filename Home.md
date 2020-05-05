@@ -25,7 +25,7 @@ Welcome to the Swift iOS SDK wiki! This wiki contains useful guides and how to u
     * [Overriding the Image Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-image-assets)
     * [Overriding the Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-color-assets)
 
- *Use the following document to migrate your application to the new SDK if you are using [legacy objective-c SDK](https://github.com/somia/ninchat-sdk-ios). for you applications*
+ Use the following document to migrate your application to the new SDK if you are currently using [legacy objective-c SDK](https://github.com/somia/ninchat-sdk-ios)
 
 * [How to migrate](https://github.com/somia/ninchat-sdk-ios-swift/wiki/how-to-migrate)
 
