@@ -16,20 +16,23 @@ or in a more advanced way (the `NinchatLowLevelClient` must be imported).
 import NinchatSDKSwift
 import NinchatLowLevelClient
 
-self.ninchatSession = NINChatSession(configKey: configKey, queueID: queueID, environments: ["env1"], metadata: NINLowLevelClientProps.initiate(metadata: ["key": "value"]))
+self.ninchatSession = NINChatSession(configKey: configKey,
+                                     queueID: queueID,
+                                     environments: ["env1"],
+                                     metadata: NINLowLevelClientProps.initiate(metadata: ["key": "value"]),
+                                     configuration: NINSiteConfigurationImpl(userName:"some_name"))
 ```
 
+### Configuration
 
+Starting [version 0.2.5](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.2.5), the SDK can be initiated with a custom configuration that overrides server configurations for any set properties. 
 
 ### Optional parameters
 
 * `queueID` define a valid queue ID to join the queue directly; omit the paramter to show queue selection view.
-
 * `metadata` is an optional dictionary that can include some info about the client.
-
 * `environments` is optional and may not be required for your deployment.
-
-
+* `configuration`is optional and may be used for different situations.
 
 ### User agent header (Optional)
 

@@ -1,7 +1,7 @@
 Since this is the first stable version of the Swift SDK, this document takes a quick guide for apps migrating from [Objc SDK](https://github.com/somia/ninchat-sdk-ios) to the new modern Swift version. All examples are written in Swift for both SDKs. Versions that are compared when this guide is written:
 
 * Objc SDK: [0.0.46](https://github.com/somia/ninchat-sdk-ios/releases/tag/0.0.46)
-* Swift SDK: [0.2.2](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.2.2)
+* Swift SDK: [0.2.5](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.2.5)
 
 
 
@@ -22,14 +22,14 @@ import NinchatLowLevelClient
 
 ## Session initialization
 
-Both SDKs come with the same `init` functions.
+Both SDKs come with almost the same `init` functions, however, Swift SDK can be initiated with a custom configuration object that overrides fetched configurations from the server.
 
 ```swift
 __OBJC_SDK__
 let ninchat: NINChatSession = NINChatSession(configKey: YOUR_CONFIG_KEY, queueID: OPTIONAL_QUEUE_ID, environments: OPTIONAL_STRING_ARRAY)
 
 __SWIFT_SDK__
-let ninchat: NINChatSession = NINChatSession(configKey: YOUR_CONFIG_KEY, queueID: OPTIONAL_QUEUE_ID, environments: OPTIONAL_STRING_ARRAY)
+let ninchat: NINChatSession = NINChatSession(configKey: YOUR_CONFIG_KEY, queueID: OPTIONAL_QUEUE_ID, environments: OPTIONAL_STRING_ARRAY, configuration: CUSTOM_CONFIGURATION)
 ```
 
 

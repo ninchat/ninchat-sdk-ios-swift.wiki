@@ -8,6 +8,7 @@ Welcome to the Swift iOS SDK wiki! This wiki contains useful guides and how to u
 * [Installation](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Installation)
 * [How to use the SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage)
     * [Create the API client](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#creating-the-api-client)
+        * [Configuration](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#configuration)
         * [Optional parameters](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#optional-parameters)
         * [User agent header](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#user-agent-header-optional)
     * [Start the API client](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#start-the-api-client)
