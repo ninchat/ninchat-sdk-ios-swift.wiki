@@ -68,7 +68,7 @@ Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you m
 | .ratingNeutralText   | Text of the neutral rating button                 |
 | .ratingNegativeText  | Text of the negative rating button                |
 
-## Override Questionnaire Color Assets
+## Overriding Questionnaire Color Assets
 
 Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.3.0) supports questionnaire feature before the chat starts and after the chat is finished. Using the API delegate method `ninchat(session:overrideQuestionnaireColorAssetKey)` you may supply your own color assets as `UIColor` objects. See the table below for explanations on the supported asset keys.
 
