@@ -23,8 +23,9 @@ Welcome to the Swift iOS SDK wiki! This wiki contains useful guides and how to u
     * [SDK Log output](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#sdk-log-output)
     * [Session resume did fail](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Delegates#session-resume-did-fail)
 * [Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
-    * [Overriding the Image Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-image-assets)
-    * [Overriding the Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-the-color-assets)
+    * [Overriding Image Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-image-assets)
+    * [Overriding Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-color-assets)
+    * [Override Questionnaire Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-questionnaire-color-assets)
 
  Use the following document to migrate your application to the new SDK if you are currently using [legacy objective-c SDK](https://github.com/somia/ninchat-sdk-ios)
 
@@ -36,7 +37,9 @@ Welcome to the Swift iOS SDK wiki! This wiki contains useful guides and how to u
 
 The SDK exposes the low-level communications interface as `NINChatSession.session`. The host app may use this object to communicate to the server, bypassing the SDK logic. See [Ninchat API Reference](https://github.com/ninchat/ninchat-api/blob/v2/api.md) for information about the API's outbound Actions and inbound Events.
 
+### Questionnaire (Lightbot)
 
+Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.3.0) the SDK supports Ninchat's _Lightbot_ or _Questionnaire_ feature. For more information about how to design your _questionnaire_ follow the instruction at the wiki: https://github.com/somia/customer/wiki/Questionnaires
 
 ### Contact
 
