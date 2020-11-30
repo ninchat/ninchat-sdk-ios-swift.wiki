@@ -52,7 +52,9 @@ func ninchat(_ session: NINChatSession, onLowLevelEvent params: NINLowLevelClien
     let eventType = try! params.getString("event")
     switch eventType {
     case "channel_joined":
-        log.debug("We joined a channel.");
+      print("We joined a channel.");
+    case "error":
+      print("\(params.ninchatError?.type ?? ""): \(params.ninchatError?.reason ?? "")")
     default:
         break
     }
