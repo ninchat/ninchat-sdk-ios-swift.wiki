@@ -23,9 +23,31 @@ self.ninchatSession = NINChatSession(configKey: configKey,
                                      configuration: NINSiteConfigurationImpl(userName:"some_name"))
 ```
 
+
+
 ### Configuration
 
-Starting [version 0.2.5](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.2.5), the SDK can be initiated with a custom configuration that overrides server configurations for any set properties. 
+Starting [version 0.2.5](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.2.5), the SDK can be initiated with a custom configuration that overrides server configurations for any set properties. Available configurations are accessible under `NINSiteConfiguration` protocol and are described in the upcoming sections.
+
+
+
+#### Username
+
+To override username for the SDK of version 0.2.5 and above, you can use the initialiser in `NINSiteConfiguration`
+
+```swift
+/// Define custom configuration
+let configuration: NINSiteConfiguration = NINSiteConfigurationImpl(userName: /* USERNAME */)
+
+/// Initiate the SDK using the configuration
+let ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
+                                    queueID: /* QUEUE ID */,
+                                    environments: /* ENVIRONMENTS */,
+                                    metadata: /* METADATA */ ,
+                                    configuration: configuration)
+```
+
+
 
 ### Optional parameters
 
