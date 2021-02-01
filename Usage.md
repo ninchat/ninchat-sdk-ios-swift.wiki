@@ -7,7 +7,7 @@ You must keep a reference to the created API client instance until the SDK UI te
 ```swift
 import NinchatSDKSwift
 
-self.ninchatSession = NINChatSession(configKey: configKey)
+self.ninchatSession = NINChatSession(configKey: /* CONFIG KEY */)
 ```
 
 or in a more advanced way (the `NinchatLowLevelClient` must be imported).
@@ -16,11 +16,11 @@ or in a more advanced way (the `NinchatLowLevelClient` must be imported).
 import NinchatSDKSwift
 import NinchatLowLevelClient
 
-self.ninchatSession = NINChatSession(configKey: configKey,
-                                     queueID: queueID,
-                                     environments: ["env1"],
-                                     metadata: NINLowLevelClientProps.initiate(metadata: ["key": "value"]),
-                                     configuration: NINSiteConfigurationImpl(userName:"some_name"))
+self.ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
+                                     queueID: /* QUEUE ID */,
+                                     environments: /* ENVIRONMENTS */,
+                                     metadata: /* METADATA */,
+                                     configuration: /* CONFIGURATION */)
 ```
 
 
@@ -43,7 +43,7 @@ let configuration: NINSiteConfiguration = NINSiteConfigurationImpl(userName: /* 
 let ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
                                     queueID: /* QUEUE ID */,
                                     environments: /* ENVIRONMENTS */,
-                                    metadata: /* METADATA */ ,
+                                    metadata: /* METADATA */,
                                     configuration: configuration)
 ```
 
@@ -55,6 +55,8 @@ let ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
 * `metadata` is an optional dictionary that can include some info about the client.
 * `environments` is optional and may not be required for your deployment.
 * `configuration`is optional and may be used for different situations.
+
+
 
 ### User agent header (Optional)
 
