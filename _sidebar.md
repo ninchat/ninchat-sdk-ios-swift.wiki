@@ -1,3 +1,5 @@
+# Table of Contents
+
 * [Installation](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Installation)
 * [How to use the SDK](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage)
   * [Create the API client](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#creating-the-api-client)
