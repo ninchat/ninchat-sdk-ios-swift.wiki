@@ -4,39 +4,38 @@ Using the API delegate method `ninchat(session:overrideImageAssetForKey:)` you m
 
 Note that all the buttons may not be available in the UI. All the assets should be transparent where there is no color.
 
-| Asset key                     | Related UI control(s)                                     | Notes                                                        |
-| ----------------------------- | --------------------------------------------------------- | ------------------------------------------------------------ |
-| .primaryButton                | Background for the 'primary' button                       |                                                              |
-| .secondaryButton              | Background for the 'secondary' button                     |                                                              |
-| .iconDownload                 | Download button icon                                      |                                                              |
-| .iconLoader                   | Progress indicator icon in queue view.                    |                                                              |
-| .chatWritingIndicator         | User is typing.. Indicator icon in chat bubble            | Should be [animated](https://developer.apple.com/documentation/uikit/uiimage/1624149-animatedimagewithimages). |
-| .chatBackground               | Chat view's repeating texture.                            | Should be repeatable (tiling).                               |
-| .chatCloseButton              | Background for 'close chat' button.                       |                                                              |
-| .iconChatCloseButton          | Close icon for 'close chat' button.                       |                                                              |
-| .chatBubbleLeft               | Background for left side chat bubble (first message)      | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleLeftRepeated       | Background for left side chat bubble (serial message)     | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleRight              | Background for reveright side chat bubble (first message) | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleRightRepeated      | Background for right side chat bubble (serial message)    | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .iconRatingPositive           | Ratings view positive icon                                |                                                              |
-| .iconRatingNeutral            | Ratings view neutral icon                                 |                                                              |
-| .iconRatingNegative           | Ratings view negative icon                                |                                                              |
-| .chatAvatarRight              | Placeholder avatar icon for my messages.                  |                                                              |
-| .chatAvatarLeft               | Placeholder avatar icon for others' messages.             |                                                              |
-| .chatPlayVideo                | Play icon for videos                                      |                                                              |
-| .iconTextareaCamera           | Start video call button                                   |                                                              |
-| .iconTextareaAttachment       | Add attachment button                                     |                                                              |
-| .textareaSubmitButton         | Background for send message button                        | When button title is set                                     |
-| .iconTextareaSubmitButtonIcon | Icon for send message button                              | When no button title is set                                  |
-| .iconVideoToggleFull          | Expand video to fullscreen                                |                                                              |
-| .iconVideoToggleNormal        | Shrink video to fit a window                              |                                                              |
-| .iconVideoSoundOn             | Sound is enabled                                          |                                                              |
-| .iconVideoSoundOff            | Sound is muted                                            |                                                              |
-| .iconVideoMicrohoneOn         | Microphone is enabled                                     |                                                              |
-| .iconVideoMicrophoneOff       | Microphone is muted                                       |                                                              |
-| .iconVideoCameraOn            | Camera is on                                              |                                                              |
-| .iconVideoCameraOff           | Camera is off                                             |                                                              |
-| .iconVideoHangup              | End the video call                                        |                                                              |
+| Asset key                | Related UI control(s)                                     | Notes                                                        |
+| ------------------------ | --------------------------------------------------------- | ------------------------------------------------------------ |
+| .primaryButton           | Background for the 'primary' button                       |                                                              |
+| .secondaryButton         | Background for the 'secondary' button                     |                                                              |
+| .iconDownload            | Download button icon                                      |                                                              |
+| .iconLoader              | Progress indicator icon in queue view.                    |                                                              |
+| .chatWritingIndicator    | User is typing.. Indicator icon in chat bubble            | Should be [animated](https://developer.apple.com/documentation/uikit/uiimage/1624149-animatedimagewithimages). |
+| .chatBackground          | Chat view's repeating texture.                            | Should be repeatable (tiling).                               |
+| .chatCloseButton         | Background for 'close chat' button.                       |                                                              |
+| .iconChatCloseButton     | Close icon for 'close chat' button.                       |                                                              |
+| .chatBubbleLeft          | Background for left side chat bubble (first message)      | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
+| .chatBubbleLeftRepeated  | Background for left side chat bubble (serial message)     | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
+| .chatBubbleRight         | Background for reveright side chat bubble (first message) | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
+| .chatBubbleRightRepeated | Background for right side chat bubble (serial message)    | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
+| .iconRatingPositive      | Ratings view positive icon                                |                                                              |
+| .iconRatingNeutral       | Ratings view neutral icon                                 |                                                              |
+| .iconRatingNegative      | Ratings view negative icon                                |                                                              |
+| .chatAvatarRight         | Placeholder avatar icon for my messages.                  |                                                              |
+| .chatAvatarLeft          | Placeholder avatar icon for others' messages.             |                                                              |
+| .chatPlayVideo           | Play icon for videos                                      |                                                              |
+| .iconTextareaCamera      | Start video call button                                   |                                                              |
+| .iconTextareaAttachment  | Add attachment button                                     |                                                              |
+| .textareaSubmitButton    | Background for send message button                        | When button title is set                                     |
+| .iconVideoToggleFull     | Expand video to fullscreen                                |                                                              |
+| .iconVideoToggleNormal   | Shrink video to fit a window                              |                                                              |
+| .iconVideoSoundOn        | Sound is enabled                                          |                                                              |
+| .iconVideoSoundOff       | Sound is muted                                            |                                                              |
+| .iconVideoMicrohoneOn    | Microphone is enabled                                     |                                                              |
+| .iconVideoMicrophoneOff  | Microphone is muted                                       |                                                              |
+| .iconVideoCameraOn       | Camera is on                                              |                                                              |
+| .iconVideoCameraOff      | Camera is off                                             |                                                              |
+| .iconVideoHangup         | End the video call                                        |                                                              |
 
 
 
@@ -54,7 +53,8 @@ Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you m
 | .chatBubbleLeftText  | Text in others' chat messages                     |
 | .chatBubbleRightText | Text in my chat messages                          |
 | .textareaText        | Chat input text                                   |
-| .textareaSubmitText  | Message submit button title                       |
+| .textareaSubmit      | Background of the submit button                   |
+| .textareaSubmitText  | Text of the submit button title                   |
 | .chatBubbleLeftLink  | Link color in others' messages                    |
 | .chatBubbleRightLink | Link color in my messages                         |
 | .modalBackground     | Background in 'modal dialogs'                     |
