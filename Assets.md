@@ -12,12 +12,13 @@ Note that all the buttons may not be available in the UI. All the assets should 
 | .iconLoader              | Progress indicator icon in queue view.                    |                                                              |
 | .chatWritingIndicator    | User is typing.. Indicator icon in chat bubble            | Should be [animated](https://developer.apple.com/documentation/uikit/uiimage/1624149-animatedimagewithimages). |
 | .chatBackground          | Chat view's repeating texture.                            | Should be repeatable (tiling).                               |
-| .chatCloseButton         | Background for 'close chat' button.                       |                                                              |
+| .chatCloseButton         | Background for 'close chat' button if it has title.       | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets) as it needs to stretch. |
+| .chatCloseButtonEmpty    | Background for 'close chat' button if it has no title.    |                                                              |
 | .iconChatCloseButton     | Close icon for 'close chat' button.                       |                                                              |
-| .chatBubbleLeft          | Background for left side chat bubble (first message)      | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleLeftRepeated  | Background for left side chat bubble (serial message)     | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleRight         | Background for reveright side chat bubble (first message) | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
-| .chatBubbleRightRepeated | Background for right side chat bubble (serial message)    | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets?language=objc) as it needs to stretch. |
+| .chatBubbleLeft          | Background for left side chat bubble (first message)      | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets) as it needs to stretch. |
+| .chatBubbleLeftRepeated  | Background for left side chat bubble (serial message)     | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets) as it needs to stretch. |
+| .chatBubbleRight         | Background for reveright side chat bubble (first message) | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets) as it needs to stretch. |
+| .chatBubbleRightRepeated | Background for right side chat bubble (serial message)    | Must be [sliced](https://developer.apple.com/documentation/uikit/uiimage/1624102-resizableimagewithcapinsets) as it needs to stretch. |
 | .iconRatingPositive      | Ratings view positive icon                                |                                                              |
 | .iconRatingNeutral       | Ratings view neutral icon                                 |                                                              |
 | .iconRatingNegative      | Ratings view negative icon                                |                                                              |
