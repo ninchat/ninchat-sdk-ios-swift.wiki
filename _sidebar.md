@@ -23,4 +23,5 @@
 * [Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
   * [Overriding Image Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-image-assets)
   * [Overriding Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-color-assets)
+  * [Overriding UIKit Layers](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-uikit-layers)
   * [Overriding Questionnaire Color Assets](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets#overriding-questionnaire-color-assets)
