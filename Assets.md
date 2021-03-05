@@ -75,7 +75,7 @@ Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you m
 
 
 
-## Overriding UIKit
+## Overriding UIKit Layers
 
 Starting version [0.4.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.4.0), the SDK introduces `ninchat(session:overrideLayer)` delegate as a more sophisticated approach for overriding UIKit elements. By benefiting from `CALayer `, the application can apply any UI changes including border width and radius, background colors and gradients, and many other options.   The below is a list of supported overriding options, which would be extended in a near future. 
 
