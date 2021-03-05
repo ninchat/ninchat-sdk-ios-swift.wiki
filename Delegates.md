@@ -15,9 +15,9 @@ func ninchatDidEnd(_ ninchat: NINChatSession) {
 
 
 
-### Override SDK assets (color, image)
+### Override SDK assets (color, image, CALayer)
 
-These *optional* methods are called when ever loading an overrideable graphics asset. The host app may supply a custom UIImage and UIColor to be shown in the SDK UI. For any asset it does NOT wish to override, return nil. List of available keys are available [here](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
+These *optional* methods are called when ever loading an overrideable graphics asset. The host app may supply a custom UIImage and UIColor to be shown in the SDK UI. Starting version [0.4.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.4.0), the SDK has an additional delegate function for overriding UIKit layers. List of available keys are available [here](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Assets)
 
 ```swift
 func ninchat(_ session: NINChatSession, overrideColorAssetForKey assetKey: ColorConstants) -> UIColor? {
@@ -36,6 +36,20 @@ func ninchat(_ session: NINChatSession, overrideImageAssetForKey assetKey: Asset
     default:
         return nil
     }
+}
+
+func ninchat(_ session: NINChatSession, overrideLayer assetKey: CALayerConstant) -> CALayer? {
+  switch assetKey {
+    case .ninchatChatCloseButton:
+      let layer = CALayer()
+    	layer.backgroundColor = UIColor.red.cgColor
+    	layer.masksToBounds = true
+    	layer.cornerRadius = 20.0
+    	layer.borderWidth = 1.0
+    	return layer
+    default:
+        return nil
+  }
 }
 ```
 
@@ -71,7 +85,6 @@ This *optional* method is called when the SDK emits a log message.
 func ninchat(_ session: NINChatSession, didOutputSDKLog message: String) {
     log.debug("Ninchat session ended; removing the SDK UI")
 }
-
 ```
 
 
