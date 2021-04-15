@@ -23,7 +23,7 @@ self.ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
                                      configuration: /* CONFIGURATION */)
 ```
 
-
+-----------
 
 ### Configuration
 
@@ -66,7 +66,7 @@ To append information as the user agent header to your requests, use the followi
 ninchatSession.appDetails = "app-name/version (more; details)"
 ```
 
-
+-----------
 
 ## Start the API client
 
@@ -106,7 +106,7 @@ Starting version [0.3.10](https://github.com/somia/ninchat-sdk-ios-swift/release
 
 **Additionally note that the SDK raises error if the metadata contains an invalid secure token.** Ensure you catch errors as described in [Catch errors](https://github.com/somia/ninchat-sdk-ios-swift/wiki/Usage#catch-errors).
 
-
+-----------
 
 ## Showing the SDK UI
 
@@ -150,7 +150,7 @@ func ninchat(_ session: NINChatSession, onLowLevelEvent params: NINLowLevelClien
 }
 ```
 
-
+-----------
 
 ## Deallocate SDK
 

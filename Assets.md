@@ -39,6 +39,7 @@ Note that all the buttons may not be available in the UI. All the assets should 
 | .iconVideoHangup         | End the video call                                     |                                                              |
 
 
+-----------
 
 ## Overriding Color Assets
 
@@ -74,6 +75,7 @@ Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you m
 | .ratingNegativeText        | Text of the negative rating button                |
 
 
+-----------
 
 ## Overriding UIKit Layers
 
@@ -85,6 +87,7 @@ Starting version [0.4.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 | .ninchatTextareaSubmitButton | Chat Text Area Send Button |
 
 
+-----------
 
 ## Overriding Questionnaire Color Assets
 
