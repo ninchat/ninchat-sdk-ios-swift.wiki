@@ -45,34 +45,35 @@ Note that all the buttons may not be available in the UI. All the assets should 
 
 Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you may supply your own color assets as `UIColor` objects. See the table below for explanations on the supported asset keys.
 
-| Asset key                  | Related UI control(s)                             | Changes applied since version 0.4.4                          |
-| -------------------------- | ------------------------------------------------- | ------------------------------------------------------------ |
-| .buttonPrimaryText         | Text on 'primary' buttons                         | **renamed** - _ninchatColorButtonPrimaryText_                |
-| .buttonSecondaryText       | Text on 'secondary' buttons                       | **renamed** - _ninchatColorButtonSecondaryText_              |
-| .infoText                  | Chat view's meta information (eg. 'Chat started') | **renamed** - _ninchatColorInfoText_                         |
-| .chatName                  | User name above chat bubbles                      | **renamed** - _ninchatColorChatName_                         |
-| .chatTimestamp             | Timestamp above chat bubbles                      | **renamed** - _ninchatColorChatTimestamp_                    |
-| .chatBubbleLeftText        | Text in others' chat messages                     | **renamed** - _ninchatColorChatBubbleLeftText_               |
-| .chatBubbleRightText       | Text in my chat messages                          | **renamed** - _ninchatColorChatBubbleRightText_              |
-| .chatBubbleLeftTint        | Background color for left side chat bubbles       | **renamed** - _ninchatColorChatBubbleLeftTint_               |
-| .chatBubbleRightTint       | Background color for right side chat bubbles      | **renamed** - _ninchatColorChatBubbleRightTint_              |
-| .chatCloseButtonBackground | Background Color for 'Close Chat' button.         | **deprecated** - use _CALayerConstant.ninchatChatCloseButton_ |
-| .textareaText              | Chat input text                                   | **renamed** - _ninchatColorTextareaText_                     |
-| .textareaSubmit            | Background of the submit button                   | **deprecated** - use _CALayerConstant.ninchatTextareaSubmitButton_ |
-| .textareaSubmitText        | Text of the submit button title                   | **renamed** - _ninchatColorTextareaSubmitText_               |
-| .textareaPlaceholder       | Chat input placeholder                            | **renamed** - _ninchatColorTextareaPlaceholder_              |
-| .chatBubbleLeftLink        | Link color in others' messages                    | **renamed** - _ninchatColorChatBubbleLeftLink_               |
-| .chatBubbleRightLink       | Link color in my messages                         | **renamed** - _ninchatColorChatBubbleRightLink_              |
-| .modalText                 | Text in 'modal dialogs'                           | **renamed** - _ninchatColorModalTitleText_                   |
-| .modalBackground           | Background in 'modal dialogs'                     | **deprecated** - use _CALayerConstant.ninchatModalTop_ and _CALayerConstant.ninchatModalBottom_ |
-| .backgroundTop             | Background of the top part in some views          | **deprecated** - use _CALayerConstant.ninchatBackgroundTop_  |
-| .textTop                   | Text in top parts of some views                   | **renamed** - _ninchatColorTextTop_                          |
-| .textBottom                | Text in bottom parts of some views                | **renamed** - _ninchatColorTextBottom_                       |
-| .link                      | Link color (except in chat bubbles)               | **renamed** - _ninchatColorLink_                             |
-| .backgroundBottom          | Background of the bottom part in some views       | **deprecated** - use _CALayerConstant.ninchatBackgroundBottom_ |
-| .ratingPositiveText        | Text of the positive rating button                | **renamed** - _ninchatColorRatingPositiveText_               |
-| .ratingNeutralText         | Text of the neutral rating button                 | **renamed** - _ninchatColorRatingNeutralText_                |
-| .ratingNegativeText        | Text of the negative rating button                | **renamed** - _ninchatColorRatingNegativeText_               |
+| Asset key                        | Related UI control(s)                             | Changes applied since version 0.4.4                          |
+| -------------------------------- | ------------------------------------------------- | ------------------------------------------------------------ |
+| .buttonPrimaryText               | Text on 'primary' buttons                         | **renamed** - _ninchatColorButtonPrimaryText_                |
+| .buttonSecondaryText             | Text on 'secondary' buttons                       | **renamed** - _ninchatColorButtonSecondaryText_              |
+| .infoText                        | Chat view's meta information (eg. 'Chat started') | **renamed** - _ninchatColorInfoText_                         |
+| .chatName                        | User name above chat bubbles                      | **renamed** - _ninchatColorChatName_                         |
+| .chatTimestamp                   | Timestamp above chat bubbles                      | **renamed** - _ninchatColorChatTimestamp_                    |
+| .chatBubbleLeftText              | Text in others' chat messages                     | **renamed** - _ninchatColorChatBubbleLeftText_               |
+| .chatBubbleRightText             | Text in my chat messages                          | **renamed** - _ninchatColorChatBubbleRightText_              |
+| .chatBubbleLeftTint              | Background color for left side chat bubbles       | **renamed** - _ninchatColorChatBubbleLeftTint_               |
+| .chatBubbleRightTint             | Background color for right side chat bubbles      | **renamed** - _ninchatColorChatBubbleRightTint_              |
+| .chatCloseButtonBackground       | Background Color for 'Close Chat' button.         | **deprecated** - use _CALayerConstant.ninchatChatCloseButton_ |
+| .ninchatColorButtonCloseChatText | Text Color for 'Close Chat' button                |                                                              |
+| .textareaText                    | Chat input text                                   | **renamed** - _ninchatColorTextareaText_                     |
+| .textareaSubmit                  | Background of the submit button                   | **deprecated** - use _CALayerConstant.ninchatTextareaSubmitButton_ |
+| .textareaSubmitText              | Text of the submit button title                   | **renamed** - _ninchatColorTextareaSubmitText_               |
+| .textareaPlaceholder             | Chat input placeholder                            | **renamed** - _ninchatColorTextareaPlaceholder_              |
+| .chatBubbleLeftLink              | Link color in others' messages                    | **renamed** - _ninchatColorChatBubbleLeftLink_               |
+| .chatBubbleRightLink             | Link color in my messages                         | **renamed** - _ninchatColorChatBubbleRightLink_              |
+| .modalText                       | Text in 'modal dialogs'                           | **renamed** - _ninchatColorModalTitleText_                   |
+| .modalBackground                 | Background in 'modal dialogs'                     | **deprecated** - use _CALayerConstant.ninchatModalTop_ and _CALayerConstant.ninchatModalBottom_ |
+| .backgroundTop                   | Background of the top part in some views          | **deprecated** - use _CALayerConstant.ninchatBackgroundTop_  |
+| .textTop                         | Text in top parts of some views                   | **renamed** - _ninchatColorTextTop_                          |
+| .textBottom                      | Text in bottom parts of some views                | **renamed** - _ninchatColorTextBottom_                       |
+| .link                            | Link color (except in chat bubbles)               | **renamed** - _ninchatColorLink_                             |
+| .backgroundBottom                | Background of the bottom part in some views       | **deprecated** - use _CALayerConstant.ninchatBackgroundBottom_ |
+| .ratingPositiveText              | Text of the positive rating button                | **renamed** - _ninchatColorRatingPositiveText_               |
+| .ratingNeutralText               | Text of the neutral rating button                 | **renamed** - _ninchatColorRatingNeutralText_                |
+| .ratingNegativeText              | Text of the negative rating button                | **renamed** - _ninchatColorRatingNegativeText_               |
 
 -----------
 
