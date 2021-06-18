@@ -11,7 +11,7 @@ The SDK exposes the low-level communications interface as `NINChatSession.sessio
 
 ### Questionnaire (Lightbot)
 
-Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.3.0) the SDK supports Ninchat's _Lightbot_ or _Questionnaire_ feature. For more information about how to design your _questionnaire_ follow the instruction at the wiki: https://github.com/somia/customer/wiki/Questionnaires
+Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases/tag/0.3.0) the SDK supports Ninchat's _Lightbot_ or _Questionnaire_ feature.
 
 
 
