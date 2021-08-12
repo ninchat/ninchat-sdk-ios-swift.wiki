@@ -28,6 +28,7 @@ Note that all the buttons may not be available in the UI. All the assets should 
 | `ninchatIconRatingNeutral`        | Ratings view neutral icon                      |                                                              |
 | `ninchatIconRatingNegative`       | Ratings view negative icon                     |                                                              |
 | `ninchatQuestionnaireBackground`  | Questionnaire view's repeating texture.        | Should be repeatable (tiling).                               |
+| `ninchatIconMetadata`             | Metadata messages' icon                        |                                                              |
 
 -----------
 
@@ -35,32 +36,33 @@ Note that all the buttons may not be available in the UI. All the assets should 
 
 Using the API delegate method `ninchat(session:overrideColorAssetForKey:)` you may supply your own color assets as `UIColor` objects. See the table below for explanations on the supported asset keys.
 
-| Asset key                         | Related UI control(s)                                     |
-| --------------------------------- | --------------------------------------------------------- |
-| `ninchatColorButtonPrimaryText`   | Text on 'primary' buttons                                 |
-| `ninchatColorButtonSecondaryText` | Text on 'secondary' buttons                               |
-| `ninchatColorInfoText`            | Chat view's meta information (eg. 'Chat started')         |
-| `ninchatColorChatName`            | User name above chat bubbles                              |
-| `ninchatColorChatTimestamp`       | Timestamp above chat bubbles                              |
-| `ninchatColorChatBubbleLeftText`  | Text in others' chat messages                             |
-| `ninchatColorChatBubbleRightText` | Text in my chat messages                                  |
-| `ninchatColorChatBubbleLeftTint`  | Background color for left side chat bubbles               |
-| `ninchatColorChatBubbleRightTint` | Background color for right side chat bubbles              |
-| `ninchatColorTextareaText`        | Chat input text                                           |
-| `ninchatColorTextareaSubmitText`  | Text of the submit button title                           |
-| `ninchatColorTextareaPlaceholder` | Chat input placeholder                                    |
-| `ninchatColorChatBubbleLeftLink`  | Link color in others' messages                            |
-| `ninchatColorChatBubbleRightLink` | Link color in my messages                                 |
-| `ninchatColorModalTitleText`      | Text in 'modal dialogs'                                   |
-| `ninchatColorTextTop`             | Text in top parts of some views                           |
-| `ninchatColorTextBottom`          | Text in bottom parts of some views                        |
-| `ninchatColorLink`                | Link color (except in chat bubbles)                       |
-| `ninchatColorRatingPositiveText`  | Text of the positive rating button                        |
-| `ninchatColorRatingNeutralText`   | Text of the neutral rating button                         |
-| `ninchatColorRatingNegativeText`  | Text of the negative rating button                        |
-| `ninchatColorTitlebarCloseText`   | Text of the close button in the titlebar                  |
-| `ninchatColorCloseText`           | Text of the close button when the agent closes the chat   |
-| `ninchatColorCloseChatText`       | Text of the close button in other places, e.g. queue page |
+| Asset key                           | Related UI control(s)                                     |
+| ----------------------------------- | --------------------------------------------------------- |
+| `ninchatColorButtonPrimaryText`     | Text on 'primary' buttons                                 |
+| `ninchatColorButtonSecondaryText`   | Text on 'secondary' buttons                               |
+| `ninchatColorInfoText`              | Chat view's meta information (eg. 'Chat started')         |
+| `ninchatColorChatName`              | User name above chat bubbles                              |
+| `ninchatColorChatTimestamp`         | Timestamp above chat bubbles                              |
+| `ninchatColorChatBubbleLeftText`    | Text in others' chat messages                             |
+| `ninchatColorChatBubbleRightText`   | Text in my chat messages                                  |
+| `ninchatColorChatBubbleLeftTint`    | Background color for left side chat bubbles               |
+| `ninchatColorChatBubbleRightTint`   | Background color for right side chat bubbles              |
+| `ninchatColorTextareaText`          | Chat input text                                           |
+| `ninchatColorTextareaSubmitText`    | Text of the submit button title                           |
+| `ninchatColorTextareaPlaceholder`   | Chat input placeholder                                    |
+| `ninchatColorChatBubbleLeftLink`    | Link color in others' messages                            |
+| `ninchatColorChatBubbleRightLink`   | Link color in my messages                                 |
+| `ninchatColorModalTitleText`        | Text in 'modal dialogs'                                   |
+| `ninchatColorTextTop`               | Text in top parts of some views                           |
+| `ninchatColorTextBottom`            | Text in bottom parts of some views                        |
+| `ninchatColorLink`                  | Link color (except in chat bubbles)                       |
+| `ninchatColorRatingPositiveText`    | Text of the positive rating button                        |
+| `ninchatColorRatingNeutralText`     | Text of the neutral rating button                         |
+| `ninchatColorRatingNegativeText`    | Text of the negative rating button                        |
+| `ninchatColorTitlebarCloseText`     | Text of the close button in the titlebar                  |
+| `ninchatColorCloseText`             | Text of the close button when the agent closes the chat   |
+| `ninchatColorCloseChatText`         | Text of the close button in other places, e.g. queue page |
+| `ninchatColorChatBubbleComposeTint` | Background color for Compose Messages' bubbles            |
 
 -----------
 
@@ -87,6 +89,13 @@ Starting version [0.4.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 | `ninchatQuestionnaireRadioUnselected` | Questionnaire 'Radio' When Unselected                        |
 | `ninchatQuestionnaireNavigationNext`  | Questionnaire 'Next' Button                                  |
 | `ninchatQuestionnaireNavigationBack`  | Questionnaire 'Back' Button                                  |
+| `ninchatMetadataContainer`            | Metadata messages                                            |
+| `ninchatComposeSelectedButton`        | Button in Compose Messages when is selected                  |
+| `ninchatComposeUnselectedButton`      | Button in Compose Messages when is unselected                |
+| `ninchatComposeSubmitSelectedButton`  | Submit button in Compsoe Messages when is selected           |
+| `ninchatComposeSubmitButton`          | Submit button in Compsoe Messages when is unselected         |
+| `ninchatColorTextareaTextInput`       | TextArea input                                               |
+| `ninchatQuestionnaireCheckbox`        | Checkbox's shape in questionnaires                           |
 
 -----------
 
@@ -107,9 +116,13 @@ Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 | `ninchatQuestionnaireColorSelectSelectedText`     | Text, indicator, and border color for 'selected' state on _Select_ items |
 | `ninchatQuestionnaireColorSelectUnselectText`     | Text, indicator, and border color for 'normal' state on _Select_ items |
 | `ninchatQuestionnaireSelectSelected`              | Background on 'selected' state on _Select_ items             |
-| `ninchatQuestionnaireSelectUnselected`            | Background on 'deselected' state on _Select_ items           |
+| `ninchatQuestionnaireSelectUnselected`            | Background on 'unselected' state on _Select_ items           |
 | `ninchatQuestionnaireColorNavigationNextText`     | Text and border on _Next_ navigation button                  |
 | `ninchatQuestionnaireColorNavigationBackText`     | Text and border on _Back_ navigation button                  |
+| `ninchatQuestionnaireColorTextInputBorder`        | Border color for Text Input items                            |
+| `ninchatQuestionnaireColorTextInputErrorBorder`   | Border color for Text Input items when the input is not valid |
+| `ninchatQuestionnaireColorSelectBorder`           | Border color for _Select_ items                              |
+| `ninchatQuestionnaireColorBubble`                 | Background color for conversation-style questionnaire bubbles |
 
 
 
