@@ -73,14 +73,14 @@ Starting version [0.4.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 | Asset Key                             | Related UIControl(s)                                         |
 | ------------------------------------- | ------------------------------------------------------------ |
 | `ninchatTitlebarCloseButton`          | Chat Close Button in the titlebar                            |
-| `ninchatCloseButton`                  | Chat Close Button when the agent closes the chat             |
-| `ninchatChatCloseButton`              | Chat Close Button in other places, e.g. queue page           |
+| `ninchatChatCloseButton`                  | Chat Close Button when the agent closes the chat             |
+| `ninchatCloseButton`              | Chat Close Button in other places, e.g. queue page           |
 | `ninchatTextareaSubmitButton`         | Chat Text Area Send Button                                   |
 | `ninchatPrimaryButton`                | All Primary Buttons                                          |
 | `ninchatSecondaryButton`              | All Secondary Buttons                                        |
 | `ninchatTitlebarCloseEmptyButton`     | Chat Close Button With No Title in the titlebar              |
-| `ninchatCloseEmptyButton`             | Chat Close Button when the agent closes the chat With No Title |
-| `ninchatChatCloseEmptyButton`         | Chat Close Button With No Title in other places, e.g. queue page |
+| `ninchatChatCloseEmptyButton`             | Chat Close Button when the agent closes the chat With No Title |
+| `ninchatCloseEmptyButton`         | Chat Close Button With No Title in other places, e.g. queue page |
 | `ninchatModalTop`                     | Top Part In Some Views                                       |
 | `ninchatModalBottom`                  | Bottom Part In Some Views                                    |
 | `ninchatBackgroundTop`                | Background Of Top Part In Some Views                         |
