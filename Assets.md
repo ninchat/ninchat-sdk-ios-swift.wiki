@@ -107,6 +107,7 @@ Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 | ------------------------------------------------- | ------------------------------------------------------------ |
 | `ninchatQuestionnaireColorTitleText`              | Text on _Title_  items                                       |
 | `ninchatQuestionnaireColorTextInput`              | Text on _Input_ items                                        |
+| `ninchatColorTextareaSelectedText`                | Text background color on selected text in chat input         |
 | `ninchatQuestionnaireColorRadioSelectedText`      | Text on 'primary' _Radio_ buttons                            |
 | `ninchatQuestionnaireColorRadioUnselectedText`    | Text on 'secondary' _Radio_ buttons                          |
 | `ninchatQuestionnaireColorCheckboxSelectedText`   | Text on 'primary' _Checkbox_ items                           |
