@@ -20,8 +20,7 @@ self.ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
                                      queueID: /* QUEUE ID */,
                                      environments: /* ENVIRONMENTS */,
                                      metadata: /* METADATA */,
-                                     configuration: /* CONFIGURATION */
-                                     modalPresentationStyle: /* MODAL PRESENTATION STYLE */)
+                                     configuration: /* CONFIGURATION */)
 ```
 
 -----------
