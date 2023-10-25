@@ -55,7 +55,7 @@ let ninchatSession = NINChatSession(configKey: /* CONFIG KEY */,
 * `metadata` is an optional dictionary that can include some info about the client.
 * `environments` is optional and may not be required for your deployment.
 * `configuration`is optional and may be used for different situations.
-
+* `modalPresentationStyle`is optional and may be used for setting the modal presentation style of the chat. It has the default value of `.fullScreen`.
 
 
 ### User agent header (Optional)
