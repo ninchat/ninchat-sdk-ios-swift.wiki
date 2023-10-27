@@ -17,6 +17,4 @@ Starting version [0.3.0](https://github.com/somia/ninchat-sdk-ios-swift/releases
 
 ### Contact
 
-If you have any questions, feel free to contact me:
-
-- Antti Hollanti / Ninchat [antti.hollanti@terveystalo.com](mailto:antti.hollanti@terveystalo.com)
+If you have any questions, feel free to contact [support@ninchat.com](mailto:support@ninchat.com)
